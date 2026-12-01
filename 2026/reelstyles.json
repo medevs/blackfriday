@@ -1,0 +1,13 @@
+{
+  "name": "ReelStyles",
+  "url": "https://reelstyles.com/pricing",
+  "description": "Claude skills that turn a prompt into styled short videos, free kits to start",
+  "category": "developer-tools",
+  "platforms": ["web"],
+  "deal": "Full pack $49 instead of $79, until Dec 1",
+  "pricing": "one-time",
+  "price": { "regular": 79, "sale": 49, "currency": "USD" },
+  "discount": 38,
+  "endDate": "2026-12-01",
+  "icon": "https://reelstyles.com/apple-touch-icon.png"
+}
